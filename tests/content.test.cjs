@@ -1,0 +1,4 @@
+const test=require('node:test'); const assert=require('node:assert/strict'); const fs=require('node:fs'); const path=require('node:path'); const read=p=>JSON.parse(fs.readFileSync(path.join(__dirname,'..',p),'utf8'));
+test('dictionary is valid and preserves baseline words',()=>{const {entries}=read('data/vocab.json'); assert.ok(entries.length>=14); for(const w of entries){for(const k of ['de','es','en','level']) assert.ok(w[k]);assert.match(w.level,/^(A1|A2|B1|B2|C1|C2)$/)} assert.equal(new Set(entries.map(w=>w.de)).size,entries.length);});
+test('B2 lesson has trilingual exercises with answers',()=>{const l=read('data/b2-reported-speech.json');assert.equal(l.level,'B2');assert.ok(l.exercises.length>=10);for(const e of l.exercises){assert.ok(e.prompt&&e.answer&&e.explanation);}});
+test('entry point references existing application script',()=>{assert.ok(fs.existsSync(path.join(__dirname,'../js/app.js')));});
