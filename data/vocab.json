@@ -4,6 +4,114 @@
   },
   "entries": [
     {
+      "de": "abschließen",
+      "es": "terminar",
+      "en": "complete",
+      "level": "B2",
+      "synonyms": [
+        "beenden"
+      ],
+      "antonyms": [
+        "beginnen"
+      ],
+      "example": "Die Arbeiten sind abgeschlossen."
+    },
+    {
+      "de": "arbeiten",
+      "es": "trabajar",
+      "en": "work",
+      "level": "A1"
+    },
+    {
+      "de": "beibehalten",
+      "es": "mantener",
+      "en": "retain",
+      "level": "B2",
+      "synonyms": [
+        "bewahren"
+      ],
+      "antonyms": [
+        "ändern"
+      ],
+      "example": "Die Öffnungszeiten werden beibehalten."
+    },
+    {
+      "de": "berichten",
+      "es": "informar",
+      "en": "report",
+      "level": "B2",
+      "synonyms": [
+        "mitteilen",
+        "schildern"
+      ],
+      "antonyms": [],
+      "example": "Die Zeitung berichtet über die Arbeiten."
+    },
+    {
+      "de": "das Abendessen",
+      "es": "la cena",
+      "en": "dinner",
+      "level": "B2",
+      "synonyms": [],
+      "antonyms": [],
+      "example": "Was gibt es zum Abendessen?"
+    },
+    {
+      "de": "das Medienzentrum",
+      "es": "el centro de medios",
+      "en": "media center",
+      "level": "B2",
+      "synonyms": [],
+      "antonyms": [],
+      "example": "Das Medienzentrum öffnet morgen."
+    },
+    {
+      "de": "das Rathaus",
+      "es": "el ayuntamiento (edificio)",
+      "en": "town hall",
+      "level": "B2",
+      "synonyms": [],
+      "antonyms": [],
+      "example": "Das Rathaus wird renoviert."
+    },
+    {
+      "de": "denken",
+      "es": "pensar",
+      "en": "think",
+      "level": "B2",
+      "synonyms": [
+        "überlegen"
+      ],
+      "antonyms": [],
+      "example": "Ich denke an meine Kollegin."
+    },
+    {
+      "de": "der Bericht",
+      "es": "el informe",
+      "en": "report",
+      "level": "B2",
+      "synonyms": [
+        "Meldung"
+      ],
+      "antonyms": [],
+      "example": "Der Bericht ist ausführlich."
+    },
+    {
+      "de": "der Container",
+      "es": "el contenedor",
+      "en": "container",
+      "level": "B2",
+      "synonyms": [],
+      "antonyms": [],
+      "example": "Die Büros sind in Containern."
+    },
+    {
+      "de": "der Nachteil",
+      "es": "desventaja",
+      "en": "disadvantage",
+      "level": "B1"
+    },
+    {
       "de": "der Vertrag",
       "es": "el contrato",
       "en": "contract",
@@ -11,33 +119,322 @@
       "example": "Ich unterschreibe den Vertrag."
     },
     {
+      "de": "der Vorteil",
+      "es": "ventaja",
+      "en": "advantage",
+      "level": "B1"
+    },
+    {
+      "de": "der Zusatz",
+      "es": "el añadido",
+      "en": "addition",
+      "level": "B2",
+      "synonyms": [
+        "Ergänzung"
+      ],
+      "antonyms": [],
+      "example": "Der Zusatz ist hilfreich."
+    },
+    {
+      "de": "die Abteilung",
+      "es": "el departamento",
+      "en": "department",
+      "level": "B2",
+      "synonyms": [
+        "Bereich"
+      ],
+      "antonyms": [],
+      "example": "Die Abteilung zieht um."
+    },
+    {
+      "de": "die Bauarbeiten",
+      "es": "las obras",
+      "en": "construction work",
+      "level": "B2",
+      "synonyms": [],
+      "antonyms": [],
+      "example": "Während der Bauarbeiten bleibt das Büro offen."
+    },
+    {
+      "de": "die Bibliothek",
+      "es": "la biblioteca",
+      "en": "library",
+      "level": "B2",
+      "synonyms": [],
+      "antonyms": [],
+      "example": "Die Bibliothek ist geöffnet."
+    },
+    {
+      "de": "die Gelegenheit",
+      "es": "la ocasión",
+      "en": "opportunity",
+      "level": "B2",
+      "synonyms": [
+        "Chance",
+        "Möglichkeit"
+      ],
+      "antonyms": [],
+      "example": "Nutze die Gelegenheit."
+    },
+    {
+      "de": "die Heimatstadt",
+      "es": "la ciudad natal",
+      "en": "hometown",
+      "level": "B2",
+      "synonyms": [],
+      "antonyms": [],
+      "example": "Basel ist ihre Heimatstadt."
+    },
+    {
+      "de": "die Kollegin",
+      "es": "la compañera de trabajo",
+      "en": "female colleague",
+      "level": "B2",
+      "synonyms": [
+        "Mitarbeiterin"
+      ],
+      "antonyms": [],
+      "example": "Meine Kollegin hilft mir."
+    },
+    {
+      "de": "die Maßnahme",
+      "es": "la medida",
+      "en": "measure",
+      "level": "B2",
+      "synonyms": [
+        "Vorkehrung"
+      ],
+      "antonyms": [],
+      "example": "Die Maßnahme ist notwendig."
+    },
+    {
+      "de": "die Öffnungszeiten",
+      "es": "el horario de apertura",
+      "en": "opening hours",
+      "level": "B2",
+      "synonyms": [],
+      "antonyms": [],
+      "example": "Die Öffnungszeiten bleiben gleich."
+    },
+    {
+      "de": "die Renovierungsarbeiten",
+      "es": "las obras de renovación",
+      "en": "renovation work",
+      "level": "B2",
+      "synonyms": [],
+      "antonyms": [],
+      "example": "Die Renovierungsarbeiten dauern vier Monate."
+    },
+    {
+      "de": "die Umbaumaßnahme",
+      "es": "la actuación de remodelación",
+      "en": "remodeling measure",
+      "level": "B2",
+      "synonyms": [],
+      "antonyms": [],
+      "example": "Die Umbaumaßnahmen sind geplant."
+    },
+    {
+      "de": "essen",
+      "es": "comer",
+      "en": "eat",
+      "level": "A1"
+    },
+    {
+      "de": "gehen",
+      "es": "ir",
+      "en": "go",
+      "level": "A1"
+    },
+    {
+      "de": "gleichzeitig",
+      "es": "simultáneamente",
+      "en": "simultaneously",
+      "level": "B2",
+      "synonyms": [
+        "zugleich"
+      ],
+      "antonyms": [
+        "nacheinander"
+      ],
+      "example": "Beide arbeiten gleichzeitig."
+    },
+    {
+      "de": "kommen",
+      "es": "venir",
+      "en": "come",
+      "level": "A1"
+    },
+    {
       "de": "kündigen",
       "es": "rescindir",
       "en": "terminate",
       "level": "B2",
       "example": "Er kündigt seinen Job."
+    },
+    {
+      "de": "lernen",
+      "es": "aprender",
+      "en": "learn",
+      "level": "A1"
+    },
+    {
+      "de": "lesen",
+      "es": "leer",
+      "en": "read",
+      "level": "A1"
+    },
+    {
+      "de": "renovieren",
+      "es": "renovar",
+      "en": "renovate",
+      "level": "B2",
+      "synonyms": [
+        "erneuern"
+      ],
+      "antonyms": [],
+      "example": "Sie renovieren das Haus."
+    },
+    {
+      "de": "sauer",
+      "es": "enfadado",
+      "en": "angry",
+      "level": "B2",
+      "synonyms": [
+        "verärgert"
+      ],
+      "antonyms": [
+        "zufrieden"
+      ],
+      "example": "Er ist sauer auf mich."
+    },
+    {
+      "de": "schreiben",
+      "es": "escribir",
+      "en": "write",
+      "level": "A1"
+    },
+    {
+      "de": "sehen",
+      "es": "ver",
+      "en": "see",
+      "level": "A1"
+    },
+    {
+      "de": "sollen",
+      "es": "deber",
+      "en": "be supposed to",
+      "level": "B2",
+      "synonyms": [],
+      "antonyms": [],
+      "example": "Was soll ich tun?"
+    },
+    {
+      "de": "sprechen",
+      "es": "hablar",
+      "en": "speak",
+      "level": "A1"
+    },
+    {
+      "de": "städtisch",
+      "es": "municipal, urbano",
+      "en": "municipal, urban",
+      "level": "B2",
+      "synonyms": [
+        "kommunal"
+      ],
+      "antonyms": [
+        "ländlich (sentido urbano)"
+      ],
+      "example": "Die städtische Bibliothek öffnet."
+    },
+    {
+      "de": "trinken",
+      "es": "beber",
+      "en": "drink",
+      "level": "A1"
+    },
+    {
+      "de": "umbauen",
+      "es": "remodelar",
+      "en": "remodel",
+      "level": "B2",
+      "synonyms": [
+        "umgestalten"
+      ],
+      "antonyms": [],
+      "example": "Das Rathaus wird umgebaut."
+    },
+    {
+      "de": "unterbringen",
+      "es": "alojar, instalar",
+      "en": "accommodate, house",
+      "level": "B2",
+      "synonyms": [],
+      "antonyms": [],
+      "example": "Die Mitarbeiter werden dort untergebracht."
+    },
+    {
+      "de": "während",
+      "es": "durante",
+      "en": "during",
+      "level": "B2",
+      "synonyms": [],
+      "antonyms": [],
+      "example": "Während der Arbeiten bleibt die Tür geschlossen."
+    },
+    {
+      "de": "wieso",
+      "es": "por qué",
+      "en": "why",
+      "level": "B2",
+      "synonyms": [
+        "warum",
+        "weshalb"
+      ],
+      "antonyms": [],
+      "example": "Wieso fragst du?"
+    },
+    {
+      "de": "wissen",
+      "es": "saber",
+      "en": "know",
+      "level": "B2",
+      "synonyms": [],
+      "antonyms": [],
+      "example": "Ich möchte das wissen."
+    },
+    {
+      "de": "wollen",
+      "es": "querer",
+      "en": "want",
+      "level": "B2",
+      "synonyms": [
+        "möchten (cortés)"
+      ],
+      "antonyms": [],
+      "example": "Sie will das wissen."
+    },
+    {
+      "de": "woran",
+      "es": "en qué",
+      "en": "what ... about",
+      "level": "B2",
+      "synonyms": [],
+      "antonyms": [],
+      "example": "Woran denkst du?"
+    },
+    {
+      "de": "zusätzlich",
+      "es": "adicional, además",
+      "en": "additional, additionally",
+      "level": "B2",
+      "synonyms": [
+        "außerdem (adverbio)",
+        "ergänzend"
+      ],
+      "antonyms": [],
+      "example": "Zusätzlich gibt es einen Kurs."
     }
   ]
-}
-
-{
- "entries":[
-
- {"de":"essen","es":"comer","en":"eat","level":"A1"},
- {"de":"trinken","es":"beber","en":"drink","level":"A1"},
- {"de":"arbeiten","es":"trabajar","en":"work","level":"A1"},
- {"de":"lernen","es":"aprender","en":"learn","level":"A1"},
- {"de":"gehen","es":"ir","en":"go","level":"A1"},
- {"de":"kommen","es":"venir","en":"come","level":"A1"},
- {"de":"sehen","es":"ver","en":"see","level":"A1"},
- {"de":"sprechen","es":"hablar","en":"speak","level":"A1"},
- {"de":"lesen","es":"leer","en":"read","level":"A1"},
- {"de":"schreiben","es":"escribir","en":"write","level":"A1"},
-
- {"de":"der Vertrag","es":"contrato","en":"contract","level":"B1"},
- {"de":"kündigen","es":"rescindir","en":"terminate","level":"B2"},
- {"de":"der Vorteil","es":"ventaja","en":"advantage","level":"B1"},
- {"de":"der Nachteil","es":"desventaja","en":"disadvantage","level":"B1"}
-
- ]
 }
